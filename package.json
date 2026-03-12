@@ -1,0 +1,13 @@
+{
+  "name": "lara-scheduler",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node scheduler.js"
+  },
+  "dependencies": {
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.7",
+    "@anthropic-ai/sdk": "^0.24.0"
+  }
+}
